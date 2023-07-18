@@ -1,0 +1,1 @@
+Magic and magical effects are composed of three components - [[Effect]], [[Range]], and [[Volume]]. From these three components other properties are derived - [[Spell Dice]], [[Sustain]], and Required Skill Level. Lastly, [[Spell Difficulty]] is derived from the *spell dice* property.

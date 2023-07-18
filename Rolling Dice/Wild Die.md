@@ -1,0 +1,3 @@
+---
+alias: wild die
+---

@@ -1,0 +1,1 @@
+A condition reducing the available [[Potential|potential]] by 1P for each level of the condition. Treated by [[rest]]. 

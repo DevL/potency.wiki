@@ -1,0 +1,1 @@
+When the exact order and sequence of events become important, it is time to enter _real time_. This mode makes use of both [[potential]] and requires all actors involved to [[Rolling Initiative|roll initiative]]. 
